@@ -1,0 +1,13 @@
+Indikator,Hadir_Aktif_Mean,Hadir_Aktif_SD,Silent_Attenders_Mean,Silent_Attenders_SD,Presensi_Rendah_Mean,Presensi_Rendah_SD,Kruskal_Wallis_H,p_value_KW,ANOVA_F,p_value_ANOVA
+Presensi Sesi (%),93.71,4.21,90.9,0.0,79.95,3.8,355.17,7.5243e-78,613.71,5.6729e-127
+Interaksi Aktif Sesi (%),47.52,10.75,23.74,5.92,25.96,11.28,241.36,3.8899e-53,218.7,2.4722e-66
+Responsivitas Umpan Balik (%),38.13,6.04,30.03,4.03,27.37,6.2,197.0,1.6648e-43,163.75,1.1749e-53
+Total Klik Aktivitas LMS,262.95,64.66,176.85,39.06,162.37,63.0,177.58,2.7491e-39,132.72,1.1638e-45
+Ketidakteraturan Akses (SD Hari),2.66,0.83,3.57,0.68,3.93,0.81,167.26,4.7897e-37,126.27,6.5669e-44
+Waktu Kumpul Sebelum DL (Jam),25.78,15.23,10.46,14.53,9.3,12.83,106.3,8.2758e-24,70.35,3.5530e-27
+Rata-rata Nilai Tugas,79.57,9.18,72.94,8.12,71.27,9.39,69.6,7.7158e-16,41.97,2.2112e-17
+Rata-rata Nilai Kuis,78.18,9.82,68.65,11.71,68.7,10.41,80.46,3.3690e-18,46.8,4.0084e-19
+Skor Ujian Tengah Semester (UTS),77.19,11.53,69.57,14.62,67.5,11.1,61.09,5.4373e-14,36.59,2.0879e-15
+Skor Ujian Akhir Semester (UAS),69.6,10.82,58.78,10.12,54.22,10.79,148.54,5.5464e-33,104.14,1.2242e-37
+Nilai Akhir Mata Kuliah,75.16,9.67,66.33,10.39,63.78,9.44,114.73,1.2193e-25,72.23,8.6513e-28
+"Proporsi Risiko Gagal (< 65,0) (%)",12.3,,55.0,,54.1,,88.01,7.7283e-20,,

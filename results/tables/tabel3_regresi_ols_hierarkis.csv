@@ -1,0 +1,13 @@
+Model,Variabel,Koefisien_B,Std_Error,SE_Robust_HC3,p_Robust_HC3,Beta_Terstandardisasi,t_hitung,p_value,VIF,R_squared,Adj_R_squared,Delta_R2_vs_Presensi,F_change,F_statistik
+Model 1: Nilai Akhir,const,24.05,5.575,5.94,6.1006e-05,,4.31,2e-05,,0.4806,0.477,0.1172,48.62,132.95
+Model 1: Nilai Akhir,ses_presensi_pct,0.289,0.077,0.083,5.8416e-04,0.202,3.76,0.000196,2.39,0.4806,0.477,0.1172,48.62,132.95
+Model 1: Nilai Akhir,ses_interaksi_pct,0.183,0.05,0.053,5.5710e-04,0.252,3.66,0.000283,3.94,0.4806,0.477,0.1172,48.62,132.95
+Model 1: Nilai Akhir,ses_feedback_pct,0.413,0.092,0.094,1.3218e-05,0.297,4.47,1e-05,3.66,0.4806,0.477,0.1172,48.62,132.95
+Model 2: Skor UAS,const,3.033,5.852,5.96,6.1107e-01,,0.52,0.604513,,0.5904,0.5875,0.1446,76.07,207.04
+Model 2: Skor UAS,ses_presensi_pct,0.374,0.081,0.084,1.0735e-05,0.221,4.64,5e-06,2.39,0.5904,0.5875,0.1446,76.07,207.04
+Model 2: Skor UAS,ses_interaksi_pct,0.251,0.052,0.054,4.7488e-06,0.293,4.78,2e-06,3.94,0.5904,0.5875,0.1446,76.07,207.04
+Model 2: Skor UAS,ses_feedback_pct,0.523,0.097,0.099,1.8290e-07,0.319,5.4,0.0,3.66,0.5904,0.5875,0.1446,76.07,207.04
+Model 3: Pra-UAS (Kuis-UTS),const,32.024,6.404,6.975,5.7921e-06,,5.0,1e-06,,0.3366,0.332,0.0756,24.55,72.91
+Model 3: Pra-UAS (Kuis-UTS),ses_presensi_pct,0.275,0.088,0.098,5.0947e-03,0.189,3.12,0.001935,2.39,0.3366,0.332,0.0756,24.55,72.91
+Model 3: Pra-UAS (Kuis-UTS),ses_interaksi_pct,0.145,0.057,0.061,1.8363e-02,0.196,2.52,0.012101,3.94,0.3366,0.332,0.0756,24.55,72.91
+Model 3: Pra-UAS (Kuis-UTS),ses_feedback_pct,0.345,0.106,0.107,1.3283e-03,0.245,3.26,0.001216,3.66,0.3366,0.332,0.0756,24.55,72.91

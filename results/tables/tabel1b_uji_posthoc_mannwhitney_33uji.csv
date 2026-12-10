@@ -1,0 +1,34 @@
+Indikator,Pasangan_Kelompok,MannWhitney_U,p_raw,p_Holm_33uji
+Presensi Sesi (%),Hadir Aktif vs. Silent Attenders,3180.0,0.003378,0.040536
+Presensi Sesi (%),Hadir Aktif vs. Presensi Rendah,41796.0,0.0,0.0
+Presensi Sesi (%),Silent Attenders vs. Presensi Rendah,3440.0,0.0,0.0
+Interaksi Aktif Sesi (%),Hadir Aktif vs. Silent Attenders,4860.0,0.0,0.0
+Interaksi Aktif Sesi (%),Hadir Aktif vs. Presensi Rendah,38649.5,0.0,0.0
+Interaksi Aktif Sesi (%),Silent Attenders vs. Presensi Rendah,1493.5,0.336614,1.0
+Responsivitas Umpan Balik (%),Hadir Aktif vs. Silent Attenders,4186.5,0.0,0.0
+Responsivitas Umpan Balik (%),Hadir Aktif vs. Presensi Rendah,37139.5,0.0,0.0
+Responsivitas Umpan Balik (%),Silent Attenders vs. Presensi Rendah,2180.0,0.045402,0.45402
+Total Klik Aktivitas LMS,Hadir Aktif vs. Silent Attenders,4303.0,0.0,0.0
+Total Klik Aktivitas LMS,Hadir Aktif vs. Presensi Rendah,36367.5,0.0,0.0
+Total Klik Aktivitas LMS,Silent Attenders vs. Presensi Rendah,1990.5,0.250995,1.0
+Ketidakteraturan Akses (SD Hari),Hadir Aktif vs. Silent Attenders,893.5,3e-06,5.4e-05
+Ketidakteraturan Akses (SD Hari),Hadir Aktif vs. Presensi Rendah,5673.5,0.0,0.0
+Ketidakteraturan Akses (SD Hari),Silent Attenders vs. Presensi Rendah,1271.5,0.056815,0.511335
+Waktu Kumpul Sebelum DL (Jam),Hadir Aktif vs. Silent Attenders,3720.0,8e-05,0.00128
+Waktu Kumpul Sebelum DL (Jam),Hadir Aktif vs. Presensi Rendah,33025.0,0.0,0.0
+Waktu Kumpul Sebelum DL (Jam),Silent Attenders vs. Presensi Rendah,1782.0,0.793718,1.0
+Rata-rata Nilai Tugas,Hadir Aktif vs. Silent Attenders,3427.0,0.002307,0.029991
+Rata-rata Nilai Tugas,Hadir Aktif vs. Presensi Rendah,30743.0,0.0,0.0
+Rata-rata Nilai Tugas,Silent Attenders vs. Presensi Rendah,1855.0,0.567447,1.0
+Rata-rata Nilai Kuis,Hadir Aktif vs. Silent Attenders,3581.5,0.000431,0.00618
+Rata-rata Nilai Kuis,Hadir Aktif vs. Presensi Rendah,31425.5,0.0,0.0
+Rata-rata Nilai Kuis,Silent Attenders vs. Presensi Rendah,1648.0,0.761146,1.0
+Skor Ujian Tengah Semester (UTS),Hadir Aktif vs. Silent Attenders,3170.5,0.023629,0.259919
+Skor Ujian Tengah Semester (UTS),Hadir Aktif vs. Presensi Rendah,30262.0,0.0,0.0
+Skor Ujian Tengah Semester (UTS),Silent Attenders vs. Presensi Rendah,1900.0,0.445387,1.0
+Skor Ujian Akhir Semester (UAS),Hadir Aktif vs. Silent Attenders,3775.0,3.9e-05,0.000663
+Skor Ujian Akhir Semester (UAS),Hadir Aktif vs. Presensi Rendah,35328.0,0.0,0.0
+Skor Ujian Akhir Semester (UAS),Silent Attenders vs. Presensi Rendah,2124.0,0.086258,0.690064
+Nilai Akhir Mata Kuliah,Hadir Aktif vs. Silent Attenders,3585.5,0.000412,0.00618
+Nilai Akhir Mata Kuliah,Hadir Aktif vs. Presensi Rendah,33635.5,0.0,0.0
+Nilai Akhir Mata Kuliah,Silent Attenders vs. Presensi Rendah,1924.0,0.386939,1.0

@@ -1,0 +1,2 @@
+Perbandingan,n_Silent,n_Rendah,Selisih_Rerata,SE_Welch,df_Welch,IK95_Welch_Low,IK95_Welch_High,IK95_Boot5000_Low,IK95_Boot5000_High,Margin_TOST,t_lower,p_lower,t_upper,p_upper,p_TOST
+Silent Attenders - Presensi Rendah (Nilai Akhir),20,172,2.55,2.432,22.8,-2.49,7.58,-1.96,7.41,5.0,3.102,0.0025,-1.009,0.1617,0.1617

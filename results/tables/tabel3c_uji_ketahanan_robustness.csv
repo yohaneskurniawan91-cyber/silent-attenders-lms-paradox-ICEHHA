@@ -1,0 +1,13 @@
+Spesifikasi,Prediktor,B,SE,p_value,R2
+Nilai Pra-UAS Keseluruhan (Tugas+Kuis+UTS),ses_presensi_pct,0.243,0.079,0.0024,0.3753
+Nilai Pra-UAS Keseluruhan (Tugas+Kuis+UTS),ses_interaksi_pct,0.146,0.052,0.004821,0.3753
+Nilai Pra-UAS Keseluruhan (Tugas+Kuis+UTS),ses_feedback_pct,0.353,0.095,0.000239,0.3753
+Nilai Akhir + Course Fixed Effects (3 MK),ses_presensi_pct,0.33,0.072,6e-06,0.5467
+Nilai Akhir + Course Fixed Effects (3 MK),ses_interaksi_pct,0.173,0.047,0.000249,0.5467
+Nilai Akhir + Course Fixed Effects (3 MK),ses_feedback_pct,0.406,0.087,4e-06,0.5467
+Nilai Akhir + Class Fixed Effects (10 Kelas),ses_presensi_pct,0.328,0.072,7e-06,0.5574
+Nilai Akhir + Class Fixed Effects (10 Kelas),ses_interaksi_pct,0.167,0.047,0.000427,0.5574
+Nilai Akhir + Class Fixed Effects (10 Kelas),ses_feedback_pct,0.421,0.087,2e-06,0.5574
+Nilai Akhir + Random-Intercept Mixed Model (class_id),ses_presensi_pct,0.323,0.072,7e-06,
+Nilai Akhir + Random-Intercept Mixed Model (class_id),ses_interaksi_pct,0.169,0.047,0.000303,
+Nilai Akhir + Random-Intercept Mixed Model (class_id),ses_feedback_pct,0.42,0.087,1e-06,
